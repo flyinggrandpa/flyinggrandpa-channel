@@ -1,1 +1,35 @@
-hello
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flying Grandpa Channel</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.7;
+      color: #222;
+      background: #fafafa;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    h1 { margin: 0 0 12px; font-size: 2rem; }
+    p { margin: 0 0 20px; color: #555; }
+    a { color: #1a6fd4; }
+    footer { margin-top: 64px; font-size: 0.875rem; color: #888; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Flying Grandpa Channel</h1>
+    <p>个人频道主页，内容待补充。</p>
+    <p>这里将放一些文章、记录或作品。</p>
+    <footer>&copy; <span id="year"></span> Flying Grandpa</footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
